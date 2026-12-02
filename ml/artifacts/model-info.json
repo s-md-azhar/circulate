@@ -1,0 +1,13 @@
+{
+  "version": "ridge-v1.0.0",
+  "trained_at": "2026-12-02T10:24:15Z",
+  "rmsle": 0.47041,
+  "training_rows": 360000,
+  "holdout_rows": 40000,
+  "total_dataset_rows": 1481661,
+  "feature_count": 102547,
+  "data_source": "mercari-kaggle",
+  "artifact_size_mb": 1.6,
+  "residual_std": 0.47041,
+  "train_duration_sec": 83.81
+}
