@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/s-md-azhar/circulate/actions/workflows/ci.yml/badge.svg)](https://github.com/s-md-azhar/circulate/actions/workflows/ci.yml)
 
-**Live Demo:** [LIVE_DEMO_URL_PLACEHOLDER](LIVE_DEMO_URL_PLACEHOLDER) · **Deploy Guide:** [DEPLOY.md](DEPLOY.md)
+**Live Demo:** [https://circulate-c2c.vercel.app](LIVE_DEMO_URL) · **Deploy Guide:** [DEPLOY.md](DEPLOY.md)
 
 ![Circulate marketplace browse view](docs/screenshots/home.png)
 
