@@ -33,10 +33,10 @@ export default async function ListingDetailPage({
   const deltaPercent =
     detail.suggested_price_cents && detail.suggested_price_cents > 0
       ? Math.round(
-          ((detail.price_cents - detail.suggested_price_cents) /
-            detail.suggested_price_cents) *
-            100
-        )
+        ((detail.price_cents - detail.suggested_price_cents) /
+          detail.suggested_price_cents) *
+        100
+      )
       : null;
 
   return (
@@ -115,10 +115,10 @@ export default async function ListingDetailPage({
                 </div>
                 <p className="mt-0.5 text-[12px] text-ink-secondary">
                   {deltaPercent === null || Math.abs(deltaPercent) <= 5
-                    ? "Priced right around recent Mercari market comps."
+                    ? "In line with similar items the model was trained on."
                     : deltaPercent < 0
-                    ? `Priced ${Math.abs(deltaPercent)}% below the model estimate.`
-                    : `Priced ${deltaPercent}% above the model estimate.`}
+                      ? `Priced ${Math.abs(deltaPercent)}% below the model estimate.`
+                      : `Priced ${deltaPercent}% above the model estimate.`}
                 </p>
               </div>
             </div>
