@@ -1,0 +1,34 @@
+services:
+  - type: web
+    name: circulate-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./infra/api.Dockerfile
+    dockerContext: .
+    healthCheckPath: /healthz
+    envVars:
+      - key: API_PORT
+        value: "8080"
+      - key: DATABASE_URL
+        sync: false
+      - key: ML_SERVICE_URL
+        sync: false
+      - key: ML_TIMEOUT_MS
+        value: "500"
+      - key: CORS_ALLOWED_ORIGINS
+        sync: false
+      - key: SEED_ON_EMPTY
+        value: "true"
+      - key: LOG_LEVEL
+        value: "info"
+
+  - type: web
+    name: circulate-ml
+    runtime: docker
+    plan: free
+    dockerfilePath: ./infra/ml.Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: ML_PORT
+        value: "8000"
