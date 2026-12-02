@@ -1,0 +1,15 @@
+.git/
+ml/data/
+ml/.pytest_cache/
+ml/.ruff_cache/
+ml/__pycache__/
+**/__pycache__/
+*.tsv
+*.7z
+.env
+.env.*
+!.env.example
+web/node_modules/
+web/.next/
+docs/
+*.log
